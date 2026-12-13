@@ -1,0 +1,120 @@
+.veracity {
+  display: grid;
+  justify-items: start;
+  gap: 0.4rem;
+  color: var(--stone);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.veracity > span {
+  border: 1px solid var(--charcoal);
+  padding: 0.3rem 0.45rem;
+}
+
+.documented > span {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.contested > span {
+  border-style: dashed;
+  color: var(--paper);
+}
+
+.illustrative > span {
+  border-color: var(--oxide);
+  color: var(--paper);
+}
+
+.veracity p {
+  max-width: 50ch;
+  color: var(--stone);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.bookmark {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  border: 0;
+  border-top: 1px solid var(--charcoal);
+  background: transparent;
+  color: var(--stone);
+  padding: 0.75rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.mark {
+  width: 1.25rem;
+  height: 1.25rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--charcoal);
+  color: var(--ivory);
+  line-height: 1;
+}
+
+.saved {
+  color: var(--ivory);
+}
+
+.saved .mark {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.card {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+}
+
+.imageLink {
+  display: block;
+  color: inherit;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.catalogue {
+  margin: 0;
+  color: var(--stone);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: clamp(1.8rem, 3vw, 3.25rem);
+  line-height: 0.95;
+}
+
+.cardTitle a {
+  color: var(--ivory);
+  text-decoration: none;
+}
+
+.tagline {
+  max-width: 38ch;
+  margin: 0;
+  color: var(--stone);
+  line-height: 1.5;
+}

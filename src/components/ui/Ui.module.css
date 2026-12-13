@@ -1,0 +1,135 @@
+.button {
+  min-height: 44px;
+  border: 1px solid var(--charcoal);
+  border-radius: 0;
+  padding: 0.75rem 1rem;
+  background: transparent;
+  color: var(--ivory);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.primary {
+  border-color: var(--ivory);
+  background: var(--ivory);
+  color: var(--ink-950);
+}
+
+.secondary:hover,
+.quiet:hover {
+  border-color: var(--ivory);
+}
+
+.quiet {
+  border-color: transparent;
+  padding-inline: 0;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid var(--charcoal);
+  padding: 0.3rem 0.45rem;
+  color: var(--stone);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.gold {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.oxide {
+  border-color: var(--oxide);
+  color: var(--paper);
+}
+
+.skeleton {
+  min-height: 12rem;
+  background: var(--ink-800);
+  border: 1px solid var(--charcoal);
+  animation: skeleton-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes skeleton-pulse {
+  50% { opacity: 0.55; }
+}
+
+.progressTrack {
+  position: fixed;
+  z-index: 500;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  pointer-events: none;
+  background: transparent;
+}
+
+.progressValue {
+  display: block;
+  height: 100%;
+  background: var(--amber);
+}
+
+.field {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.field label {
+  color: var(--ivory);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border: 1px solid var(--charcoal);
+  border-radius: 0;
+  background: var(--ink-900);
+  color: var(--ivory);
+  padding: 0.75rem;
+}
+
+.field textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+
+.field [aria-invalid='true'] {
+  border-color: var(--oxide);
+}
+
+.hint,
+.error {
+  margin: 0;
+  font-size: 0.75rem;
+}
+
+.hint {
+  color: var(--stone);
+}
+
+.error {
+  color: var(--paper);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}

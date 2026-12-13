@@ -1,0 +1,230 @@
+.page {
+  min-height: 70vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: var(--rule);
+}
+
+.pageHeader {
+  min-height: 70vh;
+  display: grid;
+  align-content: end;
+  border-right: var(--rule);
+  padding: clamp(3rem, 7vw, 7rem) var(--gutter);
+}
+
+.pageHeader p,
+.sectionIndex,
+.confirmation .slipId,
+.receipts time,
+.archiveCategory {
+  color: var(--gold);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.pageHeader h1 {
+  max-width: 8ch;
+  margin: 1.25rem 0 0;
+  font-size: clamp(4rem, 8vw, 8rem);
+  line-height: 0.86;
+}
+
+.form {
+  display: grid;
+  align-content: start;
+  gap: 1.25rem;
+  padding: clamp(3rem, 6vw, 6rem) var(--gutter);
+}
+
+.field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.field label {
+  color: var(--ivory);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.field label span {
+  color: var(--stone);
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--charcoal);
+  border-radius: 0;
+  background: var(--ink-900);
+  color: var(--ivory);
+  padding: 0.75rem;
+}
+
+.field textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.field [aria-invalid='true'] {
+  border-color: var(--oxide);
+}
+
+.field p,
+.error,
+.emptyText {
+  margin: 0;
+  color: var(--paper);
+  font-size: 0.78rem;
+}
+
+.submit,
+.confirmation button,
+.receipts button {
+  min-height: 44px;
+  border: 1px solid var(--charcoal);
+  background: transparent;
+  color: var(--ivory);
+  padding: 0.75rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.submit:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.confirmation {
+  min-height: 70vh;
+  display: grid;
+  place-items: center;
+  border-top: var(--rule);
+  padding: var(--gutter);
+}
+
+.slip {
+  width: min(680px, 100%);
+  min-height: 420px;
+  display: grid;
+  align-content: center;
+  border: 1px solid var(--gold);
+  padding: clamp(2rem, 6vw, 5rem);
+  background: var(--paper);
+  color: var(--ink-950);
+}
+
+.slip h1 {
+  max-width: 10ch;
+  margin: 1.5rem 0;
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 0.9;
+}
+
+.slip p:not(.slipId) {
+  max-width: 34ch;
+}
+
+.slip .slipId {
+  color: var(--ink-800);
+}
+
+.slip button {
+  justify-self: start;
+  margin-top: 2rem;
+  border-color: var(--ink-950);
+  color: var(--ink-950);
+}
+
+.slip a {
+  justify-self: start;
+  margin-top: 1rem;
+  color: var(--ink-950);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.receipts,
+.archive {
+  border-top: var(--rule);
+  padding: clamp(4rem, 8vw, 8rem) var(--gutter);
+}
+
+.receipts h2,
+.archive h2 {
+  margin: 1.25rem 0 3rem;
+  font-size: clamp(3rem, 6vw, 6rem);
+}
+
+.receipts ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.receipts li {
+  min-height: 88px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  border-bottom: var(--rule);
+}
+
+.receipts li div {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.receipts time {
+  color: var(--stone);
+}
+
+.archiveGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 3rem);
+}
+
+.archiveGrid article {
+  border-top: var(--rule);
+  padding-top: 1rem;
+}
+
+.archiveGrid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  filter: saturate(0.7);
+}
+
+.archiveGrid h3 {
+  margin: 0.75rem 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.archiveGrid article > p:not(.archiveCategory) {
+  color: var(--stone);
+  line-height: 1.55;
+}
+
+.archiveGrid small {
+  color: var(--gold);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 639px) {
+  .page { grid-template-columns: 1fr; }
+  .pageHeader { min-height: 45vh; border-right: 0; border-bottom: var(--rule); }
+  .archiveGrid { grid-template-columns: 1fr; }
+}

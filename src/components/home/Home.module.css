@@ -1,0 +1,341 @@
+.hero {
+  min-height: 88vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: clamp(2rem, 5vw, 5rem) var(--gutter);
+  border-top: var(--rule);
+  overflow: hidden;
+}
+
+.heroMeta,
+.sectionIndex,
+.heroFooter,
+.featuredActions,
+.categoryCount,
+.recentDate,
+.almostNumber,
+.almostList small {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.heroMeta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--gold);
+}
+
+.hero h1 {
+  align-self: end;
+  max-width: 11ch;
+  margin: 0;
+  font-size: clamp(5rem, 12vw, 11rem);
+  line-height: 0.78;
+  letter-spacing: -0.065em;
+}
+
+.heroFooter {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) auto auto;
+  align-items: end;
+  gap: 1.5rem;
+  border-top: var(--rule);
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+}
+
+.heroFooter p {
+  max-width: 30ch;
+  margin: 0;
+  color: var(--stone);
+  text-transform: none;
+}
+
+.heroFooter button,
+.heroFooter a,
+.featuredActions a,
+.contribute a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--charcoal);
+  background: transparent;
+  color: var(--ivory);
+  padding: 0.75rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.sectionIndex {
+  color: var(--gold);
+}
+
+.statement {
+  min-height: 70vh;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-content: center;
+  gap: 2rem;
+  border-top: var(--rule);
+  padding: clamp(4rem, 10vw, 9rem) var(--gutter);
+}
+
+.statementText {
+  grid-column: 2;
+  max-width: 11ch;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 8vw, 8rem);
+  line-height: 0.9;
+}
+
+.statementCopy {
+  grid-column: 2;
+  max-width: 32ch;
+  color: var(--stone);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  line-height: 1.55;
+}
+
+.featured {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  min-height: 76vh;
+  border-top: var(--rule);
+}
+
+.featuredImage {
+  min-width: 0;
+  border-right: var(--rule);
+  background: var(--ink-900);
+}
+
+.featuredImage > figure {
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.featuredCopy {
+  display: grid;
+  align-content: end;
+  padding: clamp(3rem, 7vw, 7rem) var(--gutter);
+}
+
+.featuredCopy h2 {
+  max-width: 9ch;
+  margin: 1.5rem 0 1rem;
+  font-size: clamp(3.5rem, 7vw, 7rem);
+  line-height: 0.86;
+}
+
+.featuredTagline {
+  max-width: 32ch;
+  color: var(--stone);
+  font-size: 1.25rem;
+}
+
+.featuredActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.collectionIndex,
+.recent,
+.almostForgot,
+.contribute {
+  border-top: var(--rule);
+  padding: clamp(4rem, 8vw, 8rem) var(--gutter);
+}
+
+.indexHeading {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: end;
+  border-bottom: var(--rule);
+  padding-bottom: 2rem;
+}
+
+.indexHeading h2,
+.recent h2,
+.almostHeading h2,
+.contribute h2 {
+  margin: 0;
+  font-size: clamp(3.5rem, 7vw, 7rem);
+  line-height: 0.9;
+}
+
+.categoryIndex {
+  display: grid;
+}
+
+.categoryIndex a {
+  min-height: 9rem;
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  align-items: center;
+  gap: 1.5rem;
+  border-bottom: var(--rule);
+  color: var(--ivory);
+  text-decoration: none;
+}
+
+.categoryNumeral {
+  color: var(--gold);
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+}
+
+.categoryIndex strong,
+.categoryIndex small {
+  display: block;
+}
+
+.categoryIndex strong {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 3.25rem);
+  font-weight: 400;
+}
+
+.categoryIndex small {
+  max-width: 45ch;
+  margin-top: 0.5rem;
+  color: var(--stone);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  text-transform: none;
+}
+
+.categoryCount {
+  color: var(--stone);
+}
+
+.recent h2 {
+  margin: 1.25rem 0 3rem;
+}
+
+.recentGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 2.5rem);
+}
+
+.recentGrid article > a {
+  display: block;
+}
+
+.recentGrid h3 {
+  margin: 0.75rem 0 0;
+  font-size: clamp(1.4rem, 2vw, 2.25rem);
+}
+
+.recentGrid h3 a {
+  color: var(--ivory);
+  text-decoration: none;
+}
+
+.recentDate {
+  margin: 0.75rem 0 0;
+  color: var(--gold);
+}
+
+.almostForgot {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.almostList {
+  border-top: var(--rule);
+}
+
+.almostList article {
+  display: grid;
+  grid-template-columns: 48px 1fr 2fr;
+  align-items: baseline;
+  gap: 1.5rem;
+  border-bottom: var(--rule);
+  padding: 1.5rem 0;
+}
+
+.almostNumber,
+.almostList small {
+  color: var(--gold);
+}
+
+.almostList h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.5vw, 2.25rem);
+  font-weight: 400;
+}
+
+.almostList p {
+  margin: 0;
+  color: var(--stone);
+  line-height: 1.5;
+}
+
+.almostList small {
+  grid-column: 2 / -1;
+  color: var(--stone);
+}
+
+.contribute {
+  min-height: 60vh;
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  background: var(--ink-900);
+}
+
+.contribute h2 {
+  max-width: 10ch;
+  margin: 1.25rem 0;
+  font-size: clamp(4rem, 9vw, 9rem);
+}
+
+.contribute p:not(.sectionIndex) {
+  max-width: 40ch;
+  color: var(--stone);
+  font-size: 1.1rem;
+}
+
+.contribute a {
+  margin-top: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .featured { grid-template-columns: 1fr 1fr; }
+  .recentGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .almostForgot { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 639px) {
+  .hero { min-height: 78vh; }
+  .hero h1 { font-size: clamp(4.25rem, 19vw, 7rem); }
+  .heroFooter { grid-template-columns: 1fr; }
+  .heroFooter button,
+  .heroFooter a { width: 100%; }
+  .statement { grid-template-columns: 1fr; }
+  .statementText,
+  .statementCopy { grid-column: 1; }
+  .featured { grid-template-columns: 1fr; }
+  .featuredImage { min-height: 32rem; border-right: 0; border-bottom: var(--rule); }
+  .indexHeading { grid-template-columns: 1fr; }
+  .categoryIndex a { grid-template-columns: 44px 1fr; }
+  .categoryCount { grid-column: 2; }
+  .recentGrid { grid-template-columns: 1fr; }
+  .almostList article,
+  .almostList article { grid-template-columns: 36px 1fr; }
+  .almostList p,
+  .almostList small { grid-column: 2; }
+}

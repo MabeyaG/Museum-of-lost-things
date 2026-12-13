@@ -1,0 +1,17 @@
+:root {
+  --ink-950: #0b0b0a;
+  --ink-900: #121211;
+  --ink-800: #1a1a18;
+  --charcoal: #262623;
+  --ash: #6f6c64;
+  --stone: #a8a398;
+  --ivory: #ece6d6;
+  --paper: #d9ccb0;
+  --amber: #c98a2b;
+  --gold: #b8964a;
+  --oxide: #8a3b2a;
+
+  --content: 1600px;
+  --gutter: clamp(1rem, 3vw, 3.5rem);
+  --rule: 1px solid var(--charcoal);
+}
